@@ -5,3 +5,5 @@ __pycache__
 results
 # excluding user settings for the GUI frontend
 configs/settings.yaml
+config.bat
+node_modules
